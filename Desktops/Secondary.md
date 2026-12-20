@@ -13,14 +13,14 @@ Internal Storage|4x 1TB Western Digital Blue SATA HDDs
 External Storage|<details><summary>2 Devices</summary>Pioneer DVD-RW of some model (IDE)</br>1.44MB 3.5" Floppy Disk Drive
 OS(s)|<details><summary>2 Systems</summary><details><summary>Windows Server 2003</summary> Standard x64 Edition</details></br><details><summary>Windows XP</summary> Professional x64 Edition</details>
 
-# "Souped up Childhood PC (Dead as of Dec 19, 2026)
+## (Dead) "Souped up" Childhood PC 
 
 :(
 
 
 | | |
 |-|-|
-Motherboard| Gigabyte GA-MA78GM-S2H (Rev 1.1) (Dead)
+Motherboard| (DEAD) Gigabyte GA-MA78GM-S2H (Rev 1.1) (2009 - Dec 19, 2026)
 BIOS| Award Modular BIOS v6.00PG (Rev F11)
 BIOS MFG | Award Software Inc.
 CPU|AMD Phenom II x4 940 (Unknown)
