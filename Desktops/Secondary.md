@@ -23,7 +23,7 @@ OS(s)|<details><summary>2 Systems</summary><details><summary>Windows Server 2003
 Motherboard| Gigabyte GA-MA78GM-S2H (Rev 1.1) (R.I.P July 2008 - December 2026)
 BIOS| Award Modular BIOS v6.00PG (Rev F11)
 BIOS MFG | Award Software Inc.
-CPU|AMD Phenom II x4 940 (Unknown)
+CPU|AMD Phenom II x4 940 (Unknown - likely good still)
 RAM | <details><summary>16GB DDR2</summary> PC2-6400 (OWC 4x4 DDR2 Kit)</details>
 GPU|NVIDIA GeForce GTX Titan X(12GB GDDR5 - Maxwell)
 Internal Storage|4x 1TB Western Digital Blue SATA HDDs
