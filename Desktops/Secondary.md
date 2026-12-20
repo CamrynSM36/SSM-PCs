@@ -1,14 +1,29 @@
-# "Souped up Childhood PC"
 
->[!NOTE]
-> The OS list may change
+# New Gigabyte AwardBIOS System
 
 | | |
 |-|-|
-Motherboard| Gigabyte GA-MA78GM-S2H (Rev 1.1)
+Motherboard | Gigabyte GA-MA790X-UD4P (Rev 1.0)
+BIOS| Award Modular BIOS v6.00PG (exact details tba)
+BIOS MFG | Award Software Inc.
+CPU|AMD Phenom x6 (exact details tba)
+RAM | <details><summary>16GB DDR2</summary> PC2-6400 (OWC 4x4 DDR2 Kit)</details>
+GPU|NVIDIA GeForce GTX Titan X(12GB GDDR5 - Maxwell)
+Internal Storage|4x 1TB Western Digital Blue SATA HDDs
+External Storage|<details><summary>2 Devices</summary>Pioneer DVD-RW of some model (IDE)</br>1.44MB 3.5" Floppy Disk Drive
+OS(s)|<details><summary>2 Systems</summary><details><summary>Windows Server 2003</summary> Standard x64 Edition</details></br><details><summary>Windows XP</summary> Professional x64 Edition</details>
+
+# "Souped up Childhood PC (Dead as of Dec 19, 2026)
+
+:(
+
+
+| | |
+|-|-|
+Motherboard| Gigabyte GA-MA78GM-S2H (Rev 1.1) (Dead)
 BIOS| Award Modular BIOS v6.00PG (Rev F11)
 BIOS MFG | Award Software Inc.
-CPU|AMD Phenom II x4 940
+CPU|AMD Phenom II x4 940 (Unknown)
 RAM | <details><summary>16GB DDR2</summary> PC2-6400 (OWC 4x4 DDR2 Kit)</details>
 GPU|NVIDIA GeForce GTX Titan X(12GB GDDR5 - Maxwell)
 Internal Storage|4x 1TB Western Digital Blue SATA HDDs
