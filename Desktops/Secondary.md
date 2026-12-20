@@ -1,5 +1,5 @@
 
-# New Gigabyte AwardBIOS System
+# New Gigabyte AwardBIOS System (Coming Soon)
 
 | | |
 |-|-|
