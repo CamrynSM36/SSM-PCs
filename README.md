@@ -11,4 +11,4 @@
 |Total|21|
 
 > [!NOTE]
-> one system died
+> one system died. i'll be back up to 22 systems soon tho.
