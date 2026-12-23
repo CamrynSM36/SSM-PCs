@@ -8,4 +8,7 @@
 |Steam Machines|2|
 |Thin Clients|1|
 | | |
-|Total|22|
+|Total|21|
+
+> [!NOTE]
+> one system died
