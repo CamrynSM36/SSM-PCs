@@ -1,7 +1,7 @@
 # Stats
 |Category|Number of Systems|
 |--------|-----------------|
-|Desktops|6|
+|Desktops|5|
 |Laptops|9|
 |Tablet PCs|2|
 |Macs|2|
