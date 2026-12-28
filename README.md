@@ -9,6 +9,3 @@
 |Thin Clients|1|
 | | |
 |Total|22|
-
-> [!NOTE]
-> one system died. i'll be back up to 22 systems soon tho.
