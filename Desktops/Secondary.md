@@ -30,7 +30,7 @@ CPU|AMD Phenom II x4 940 (Unknown - likely good still)
 RAM | <details><summary>16GB DDR2</summary> PC2-6400 (OWC 4x4 DDR2 Kit)</details>
 GPU|NVIDIA GeForce GTX Titan X(12GB GDDR5 - Maxwell)
 Internal Storage|4x 1TB Western Digital Blue SATA HDDs
-External Storage|<details><summary>2 Devices</summary>Pioneer DVD-RW of some model (IDE)</br>1.44MB 3.5" Floppy Disk Drive
+External Storage|<details><summary>2 Devices</summary>Pioneer DVR-115D DVD-RW Drive (IDE)</br>1.44MB 3.5" Floppy Disk Drive
 OS(s)|<details><summary>2 Systems</summary><details><summary>Windows Server 2003</summary> Standard x64 Edition</details></br><details><summary>Windows XP</summary> Professional x64 Edition</details>
 
 >[!NOTE]
@@ -44,15 +44,18 @@ these are the specs before i was given full ownership of the machine,(aka. the c
 
 | | |
 |-|-|
+Case | Broadway Com Corp 328-4HLW-BK
+PSU | Corsair GS700
+CPU Cooler | Rosewill RCX-Z4
 Motherboard| Gigabyte GA-MA78GM-S2H (Rev 1.1)
-BIOS | Award Modular BIOS v6.00PG (Rev F7)
+BIOS | Award Modular BIOS v6.00PG (Rev F5)
 BIOS MFG | Award Software Inc.
 CPU | AMD Athlon 64 x2 +5000
 RAM | <details><summary>4GB DDR2</summary> PC2-5600 (GSKILL 2x2GB DDR2 Kit)</details>
 GPU|EVGA GeForce GTX 560 SUPERCLOCKED (2GB GDDR5)
-Internal Storage|2x 500GB Western Digital Blue SATA HDDs
-External Storage|<details><summary>2 Devices</summary>Pioneer DVD-RW of some model (IDE)</br>a Lite-On CDRW drive of some sort.
-OS(s)|Windows 7 Professional(x86)
+Internal Storage|2x 500GB Western Digital Caviar Blue SATA HDDs
+External Storage|<details><summary>2 Devices</summary>Pioneer DVR-115D DVD-RW Drive(IDE)</br>a Lite-On CDRW drive of some sort.
+OS(s)|Windows XP(see note)</br>(2010-2015) Windows 7 Professional(x86)
 
 >[!NOTE]
->It did start off with some form of Windows XP. idr if it was Windows XP Home Edition or Windows XP Professional x64 Edition
+>It did start off with some form of Windows XP. idr if it was Windows XP Home Edition or Windows XP Professional x64 Edition. likely the former.
