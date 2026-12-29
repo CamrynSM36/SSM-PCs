@@ -34,7 +34,7 @@ External Storage|<details><summary>2 Devices</summary>Pioneer DVR-115D DVD-RW Dr
 OS(s)|<details><summary>2 Systems</summary><details><summary>Windows Server 2003</summary> Standard x64 Edition</details></br><details><summary>Windows XP</summary> Professional x64 Edition</details>
 
 >[!NOTE]
->the GTX 560 thats now in the [HP Pavilion a1610n](https://github.com/CamrynSM36/SSM-PCs/blob/main/Desktops/HP%20Pavilion%20a1620n%20Desktop.md) was in this machine previously. and was removed to make way for the listed GPU which is able to be used with Windows XP through INF modding
+>the GTX 560 thats now in the [HP Pavilion a1620n](https://github.com/CamrynSM36/SSM-PCs/blob/main/Desktops/HP%20Pavilion%20a1620n%20Desktop.md) was in this machine previously. and was removed to make way for the listed GPU which is able to be used with Windows XP through INF modding
 
 >[!IMPORTANT]
 >One day... this board will be Resurected. and restored to its initial config. 
