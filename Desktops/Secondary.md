@@ -10,7 +10,7 @@ CPU|AMD Phenom II x4 940
 RAM | <details><summary>16GB DDR2</summary> PC2-6400 (OWC 4x4 DDR2 Kit)</details>
 GPU|NVIDIA GeForce GTX Titan X(12GB GDDR5 - Maxwell)
 Internal Storage|4x 1TB Western Digital Blue SATA HDDs
-External Storage|<details><summary>2 Devices</summary>Pioneer DVD-RW of some model (IDE)</br>1.44MB 3.5" Floppy Disk Drive
+External Storage|<details><summary>2 Devices</summary>Pioneer DVR-115D DVD-RW Drive (IDE)</br>1.44MB 3.5" Floppy Disk Drive
 OS(s)|<details><summary>2 Systems</summary><details><summary>Windows Server 2003</summary> Standard x64 Edition</details></br><details><summary>Windows XP</summary> Professional x64 Edition</details>
 
 > [!NOTE]
